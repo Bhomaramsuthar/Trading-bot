@@ -1,0 +1,9 @@
+2026-05-08 12:22:50,952 - INFO - trading_bot - Preparing MARKET BUY order for 0.01 BTCUSDT...
+2026-05-08 12:22:50,952 - INFO - trading_bot - Sending API request with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-05-08 12:22:51,954 - ERROR - trading_bot - Binance API Error: Status 401 - API-key format invalid.
+2026-05-08 12:23:02,629 - INFO - trading_bot - Preparing LIMIT SELL order for 0.5 ETHUSDT...
+2026-05-08 12:23:02,629 - INFO - trading_bot - Sending API request with params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.5, 'price': 3500.0, 'timeInForce': 'GTC'}
+2026-05-08 12:23:03,239 - ERROR - trading_bot - Binance API Error: Status 401 - API-key format invalid.
+2026-05-08 12:40:16,901 - INFO - trading_bot - Preparing MARKET BUY order for 0.001 BTCUSDT...
+2026-05-08 12:40:16,902 - INFO - trading_bot - Sending API request with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-05-08 12:40:17,338 - ERROR - trading_bot - Binance API Error: Status 401 - API-key format invalid.
