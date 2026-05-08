@@ -14,6 +14,7 @@ Trading-Bot/
 ├──.env.example            # Replace with .env
 ├──.gitignore
 ├── app.py                 # Streamlit Web UI
+├── trading_bot.log        # Log file of the interactions
 ├── cli.py                 # Typer Command-Line Interface
 ├── README.md
 └── requirements.txt
